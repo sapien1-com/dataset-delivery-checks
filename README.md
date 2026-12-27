@@ -4,6 +4,18 @@ This offline CLI runs 12 checks on synthetic dataset delivery fixtures. Use it t
 
 Run `python3.11 -B verify.py` before you regenerate any files. It performs a local integrity check of the checked-in files only.
 
+## 行数对得上，数据就交付对了吗？
+
+这是一个合成的小示例。按 `case_id` 核对，预期收到 `a` 和 `b`，实际收到 `a` 和 `a`。两边都是两行，只数行数看不出差别。在仓库根目录用 Python 3.11+ 运行下面的检查，只需标准库。
+
+```sh
+python3.11 -B audit.py coverage examples/runs.csv
+```
+
+`missing` 为 1，表示缺少 `b`。`repeated` 为 1，表示 `a` 多出一行。两项相加，`review` 为 2。退出码 1 提醒你复核这批数据，程序本身运行正常。
+
+赛百闻数据（Sapien1） · [数据交付验收指南](https://sapien1.com/zh-Hans/ai-data-delivery-acceptance) · [資料交付驗收指南](https://sapien1.com/zh-Hant-TW/ai-data-delivery-acceptance)
+
 ## Reproduce
 
 Python 3.11+ · DuckDB 1.4.4 for Parquet and fixture regeneration
@@ -63,7 +75,7 @@ This check inspects 48 generated PCM signals, finding 1 recording available afte
 
 这套本地命令行工具全程离线运行，直接校验交付文件的表结构、数据切分、标签、重复 ID、时序、评分和来源字段。运行指定检查时，无复核标记返回退出码 0，命中复核标记返回 1，输入异常返回 2。脚本跑通不代表获得数据共享授权，命中的告警项仍需人工复核。
 
-[样本审阅](https://sapien1.com/zh-Hans/learn/prepare-a-data-sample) · [数据来源](https://sapien1.com/zh-Hans/dataset-evaluation) · [数据交付](https://sapien1.com/zh-Hans/ai-data-delivery-acceptance)
+[样本审阅](https://sapien1.com/zh-Hans/learn/prepare-a-data-sample) · [数据来源](https://sapien1.com/zh-Hans/dataset-evaluation)
 
 [Python code · MIT](LICENSE) · [Original data and tables · CC BY 4.0](LICENSE-DATA.md) · [Citation](CITATION.cff)
 
