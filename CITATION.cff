@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Please cite this work using the metadata below.
+title: Dataset delivery checks
+type: software
+authors:
+- name: Sapien1 Pte. Ltd.
+url: https://sapien1.com/ai-data-delivery-acceptance
+version: 1.0.0
+license: MIT

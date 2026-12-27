@@ -1,0 +1,4 @@
+position,model_label,expected_label
+0,contradiction,entailment
+1,neutral,neutral
+2,entailment,contradiction

@@ -1,0 +1,9 @@
+fictional_client,record_id,ticket_id,source,text_review,audio_review,outcome_review,matched_outcomes,reason,outcome_ids
+A,01,T01,original,yes,yes,yes,1,One complete conversation,O01
+A,02,T01,original,yes,yes,yes,1,Second call about the same ticket,O01
+B,03,T02,original,yes,no,yes,1,The client permits text review only,O02
+A,04,T03,rewritten,yes,no,yes,1,An editor reconstructed the exchange,O03
+B,05,T04,synthetic,yes,no,yes,1,An invented dialogue,O04
+A,06,T05,original,yes,yes,unknown,1,Permission to show the outcome is unresolved,O05
+B,07,T06,original,yes,no,yes,2,Two conflicting outcomes,O06a|O06b
+B,08,T07,original,yes,no,yes,0,No recorded outcome,

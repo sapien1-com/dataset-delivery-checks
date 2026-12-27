@@ -1,0 +1,4 @@
+batch,episode_index,split
+A,1,train
+A,1,test
+B,1,test

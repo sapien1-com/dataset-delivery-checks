@@ -1,0 +1,19 @@
+{
+  "publisher": "Sapien1 Pte. Ltd.",
+  "canonical": "https://sapien1.com/ai-data-delivery-acceptance",
+  "version": "1.0.0",
+  "kind": "synthetic_fixtures",
+  "tests": 12,
+  "guide_urls": {
+    "evaluations": "https://sapien1.com/research/running-and-auditing-benchmarks-guide",
+    "files": "https://sapien1.com/research/files-schemas-and-record-ids-guide",
+    "language": "https://sapien1.com/research/language-and-multilingual-tests-guide",
+    "media": "https://sapien1.com/research/images-video-and-sensor-data-guide",
+    "models": "https://sapien1.com/research/model-behavior-and-prompts-guide",
+    "quality": "https://sapien1.com/research/choosing-and-checking-data-guide",
+    "scores": "https://sapien1.com/research/interpreting-evaluation-scores-guide",
+    "search": "https://sapien1.com/research/search-and-retrieval-evaluation-guide"
+  },
+  "signal_count": 48,
+  "contains_real_recordings": false
+}

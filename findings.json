@@ -1,0 +1,99 @@
+{
+  "audio": {
+    "clips": 48,
+    "duration_mismatches": 0,
+    "late": 1,
+    "reference": "https://sapien1.com/research/audio-sample-count-after-resampling",
+    "review": 1,
+    "shared_pcm": 0,
+    "guide": "https://sapien1.com/research/images-video-and-sensor-data-guide"
+  },
+  "boxes": {
+    "boxes": 2,
+    "extra": 0,
+    "images": 1,
+    "missing": 0,
+    "reference": "https://sapien1.com/research/annotation-export-yolo-coco",
+    "review": 0,
+    "guide": "https://sapien1.com/research/images-video-and-sensor-data-guide"
+  },
+  "coverage": {
+    "extra": 0,
+    "missing": 1,
+    "reference": "https://sapien1.com/research/check-evaluation-case-ids",
+    "repeated": 1,
+    "review": 2,
+    "guide": "https://sapien1.com/research/files-schemas-and-record-ids-guide"
+  },
+  "jsonl": {
+    "duplicates": 1,
+    "reference": "https://sapien1.com/research/duplicate-json-keys",
+    "review": 1,
+    "rows": 3,
+    "guide": "https://sapien1.com/research/choosing-and-checking-data-guide"
+  },
+  "language": {
+    "nfc_collisions": 1,
+    "reference": "https://sapien1.com/research/check-unicode-case-ids",
+    "repeated": 0,
+    "review": 1,
+    "rows": 3,
+    "guide": "https://sapien1.com/research/language-and-multilingual-tests-guide"
+  },
+  "model": {
+    "positions": 3,
+    "mismatches": 2,
+    "review": 2,
+    "reference": "https://sapien1.com/research/zero-shot-nli-label-order",
+    "guide": "https://sapien1.com/research/model-behavior-and-prompts-guide"
+  },
+  "parquet": {
+    "bad_scores": 1,
+    "missing_ids": 0,
+    "reference": "https://sapien1.com/research/check-parquet-evaluation-deliveries",
+    "repeated_ids": 0,
+    "review": 1,
+    "rows": 3,
+    "guide": "https://sapien1.com/research/files-schemas-and-record-ids-guide"
+  },
+  "prompts": {
+    "reference": "https://sapien1.com/research/check-few-shot-prompt-overlap",
+    "review": 1,
+    "tests": 2,
+    "guide": "https://sapien1.com/research/running-and-auditing-benchmarks-guide"
+  },
+  "retrieval": {
+    "pairs": 3,
+    "reference": "https://sapien1.com/research/prioritize-missing-search-judgments",
+    "review": 1,
+    "guide": "https://sapien1.com/research/search-and-retrieval-evaluation-guide"
+  },
+  "scores": {
+    "correct": 1,
+    "observed_accuracy": 0.5,
+    "reference": "https://sapien1.com/research/a-scored-test-with-no-score",
+    "review": 1,
+    "rows": 3,
+    "scored": 2,
+    "guide": "https://sapien1.com/research/interpreting-evaluation-scores-guide"
+  },
+  "service": {
+    "audio": 1,
+    "both": 1,
+    "one_outcome": 3,
+    "original": 5,
+    "reference": "https://sapien1.com/zh-Hans/learn/prepare-a-data-sample",
+    "review": 5,
+    "rows": 8,
+    "text": 2,
+    "tickets": 7,
+    "guide": "https://sapien1.com/research/choosing-and-checking-data-guide"
+  },
+  "split": {
+    "reference": "https://sapien1.com/research/check-grouped-evaluation-splits",
+    "review": 1,
+    "shared_episodes": 1,
+    "test_rows": 2,
+    "guide": "https://sapien1.com/research/running-and-auditing-benchmarks-guide"
+  }
+}
