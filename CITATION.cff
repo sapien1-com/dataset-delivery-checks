@@ -4,6 +4,6 @@ title: Dataset delivery checks
 type: software
 authors:
 - name: Sapien1 Pte. Ltd.
-url: https://sapien1.com/ai-data-delivery-acceptance
+url: https://github.com/sapien1-com/dataset-delivery-checks
 version: 1.0.0
 license: MIT

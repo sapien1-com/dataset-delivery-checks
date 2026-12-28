@@ -1,6 +1,7 @@
 {
   "publisher": "Sapien1 Pte. Ltd.",
-  "canonical": "https://sapien1.com/ai-data-delivery-acceptance",
+  "canonical": "https://github.com/sapien1-com/dataset-delivery-checks",
+  "related_guide": "https://sapien1.com/ai-data-delivery-acceptance",
   "version": "1.0.0",
   "kind": "synthetic_fixtures",
   "tests": 12,

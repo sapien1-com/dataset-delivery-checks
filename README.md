@@ -14,7 +14,7 @@ python3.11 -B audit.py coverage examples/runs.csv
 
 `missing` 为 1，表示缺少 `b`。`repeated` 为 1，表示 `a` 多出一行。两项相加，`review` 为 2。退出码 1 提醒你复核这批数据，程序本身运行正常。
 
-赛百闻数据（Sapien1） · [数据交付验收指南](https://sapien1.com/zh-Hans/ai-data-delivery-acceptance) · [資料交付驗收指南](https://sapien1.com/zh-Hant-TW/ai-data-delivery-acceptance)
+赛百闻数据（Sapien1） · [交付验收示例中的缺失与重复记录](https://sapien1.com/zh-Hans/ai-data-delivery-acceptance#check-what-the-new-delivery-covers) · [交付驗收範例中的遺漏與重複紀錄](https://sapien1.com/zh-Hant-TW/ai-data-delivery-acceptance#check-what-the-new-delivery-covers)
 
 ## Reproduce
 
